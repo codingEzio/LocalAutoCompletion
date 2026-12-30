@@ -1,0 +1,17 @@
+id = "localautocompletion"
+name = "X-LocalAutoCompletion"
+kind = "ext"
+status = "active"
+managed = true
+exempt = false
+autostart = false
+data_paths = ["./Local", "./data"]
+config_paths = ["./deno.json", "./package.json"]
+git_policy = "private"
+
+[backup]
+"policy" = "preserve in place"
+
+[package]
+"profile" = "vscode"
+"inputs" = ["CHANGELOG.md", "LICENSE", "README.md", "assets/icon.png", "assets/icon.svg", "data/SOURCE.md", "data/english.json", "docs/CHANGELOG.es.md", "docs/CHANGELOG.ja.md", "docs/CHANGELOG.ko.md", "docs/CHANGELOG.ru.md", "docs/CHANGELOG.uk.md", "docs/CHANGELOG.zh-CN.md", "docs/CHANGELOG.zh-TW.md", "docs/DEMO.md", "docs/README.es.md", "docs/README.ja.md", "docs/README.ko.md", "docs/README.ru.md", "docs/README.uk.md", "docs/README.zh-CN.md", "docs/README.zh-TW.md", "extension.js", "package.json", "package.nls.es.json", "package.nls.ja.json", "package.nls.json", "package.nls.ko.json", "package.nls.ru.json", "package.nls.uk.json", "package.nls.zh-cn.json", "package.nls.zh-tw.json", "src/engine.js", "src/english.js", "data/vocabulary-receipt.json", "package-files.json"]
